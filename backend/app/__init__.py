@@ -1,0 +1,1 @@
+"""MaDoM Backend Application."""
